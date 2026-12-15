@@ -163,7 +163,7 @@ rm -rf ~/.config/O+Connect ~/.config/oplus-connect-linux-electron ~/.config/oplu
 
 - Some ColorOS port ROMs lack OPPO's vendor `AUDIO_DEVICE_OUT_IP` HAL, causing native WebRTC Opus audio to arrive silent. The daemon automatically falls back to `scrcpy` raw PCM audio (when ADB is connected) or Bluetooth A2DP Sink.
 - Android's audio policy cannot output to Bluetooth A2DP and the phone speaker simultaneously.
-- **Keyboard & Mouse Sharing** (cross-device cursor/keyboard sharing) and **Screen Extension** (using a tablet as a second display) are not yet implemented.
+- **Keyboard & Mouse Sharing** (moving your cursor off-screen onto a nearby tablet/phone without casting, similar to Universal Control) and **Screen Extension** (using a tablet as a second display) are not yet implemented. Keyboard and mouse input inside the screen mirroring window works normally.
 - Sunlogin remote desktop, UWB handoff, and Xiaobu AI are not implemented.
 
 ## Disclaimer
