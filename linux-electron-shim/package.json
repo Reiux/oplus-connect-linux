@@ -1,0 +1,13 @@
+{
+  "name": "oplus-connect-linux-electron",
+  "version": "17.100.15",
+  "private": true,
+  "main": "launcher.js",
+  "dependencies": {
+    "async-lock": "^1.4.1",
+    "lcid": "^4.0.1"
+  },
+  "devDependencies": {
+    "electron": "26.6.10"
+  }
+}

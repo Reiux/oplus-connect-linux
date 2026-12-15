@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/oplus-connectd", "crates/oplus-connect-ui"]
+resolver = "2"

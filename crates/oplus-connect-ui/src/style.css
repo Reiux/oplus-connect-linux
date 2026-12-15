@@ -1,0 +1,301 @@
+/* 1:1 macOS O+ Connect Visual Theme (ported from O+Connect.app --ds-* design tokens) */
+
+window.oplus-window {
+    background-color: #16171a;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.oplus-sidebar {
+    background-color: #1e2024;
+    border-right: 1px solid rgba(255, 255, 255, 0.07);
+    padding: 14px 12px;
+}
+
+.oplus-brand-title {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.oplus-account-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 10px 12px;
+    transition: background-color 150ms ease;
+}
+.oplus-account-card:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.oplus-avatar {
+    background: linear-gradient(135deg, #0066ff, #00c48c);
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 9999px;
+    min-width: 34px;
+    min-height: 34px;
+}
+
+.oplus-nav-btn {
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    padding: 9px 12px;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 13.5px;
+    font-weight: 500;
+}
+.oplus-nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.95);
+}
+.oplus-nav-btn.active {
+    background-color: rgba(0, 102, 255, 0.18);
+    color: #5ea0ff;
+    font-weight: 600;
+}
+
+.oplus-content {
+    background-color: #16171a;
+    padding: 24px 28px;
+}
+
+.oplus-hero-card {
+    background: linear-gradient(145deg, #21242b 0%, #1b1d22 100%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 22px 24px;
+}
+
+.oplus-device-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.oplus-status-dot {
+    background-color: #00d26a;
+    border-radius: 9999px;
+    min-width: 8px;
+    min-height: 8px;
+}
+
+.oplus-status-dot.offline {
+    background-color: #ff5c5c;
+}
+
+.oplus-primary-btn {
+    background: #0066ff;
+    color: #ffffff;
+    border-radius: 9999px;
+    padding: 8px 18px;
+    font-weight: 600;
+    font-size: 13px;
+    border: none;
+}
+.oplus-primary-btn:hover {
+    background: #1a75ff;
+}
+
+.oplus-section-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 4px;
+}
+
+.oplus-card {
+    background-color: #1f2126;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 14px;
+    padding: 14px 16px;
+}
+
+.oplus-app-tile {
+    background-color: #202329;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 14px;
+    padding: 14px 10px;
+    transition: background-color 140ms ease, border-color 140ms ease;
+}
+.oplus-app-tile:hover {
+    background-color: #292d36;
+    border-color: rgba(0, 102, 255, 0.45);
+}
+
+.oplus-pill-badge {
+    background-color: rgba(0, 210, 106, 0.14);
+    color: #3be38c;
+    border-radius: 9999px;
+    padding: 3px 10px;
+    font-size: 11.5px;
+    font-weight: 600;
+}
+
+.oplus-dim {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 12.5px;
+}
+
+/* Floating Phone Mirror / App Cast Window (1:1 port of macOS 手机投屏.app) */
+window.oplus-cast-window {
+    background-color: #0b0c0e;
+    border-radius: 16px;
+}
+
+.macos-cast-titlebar {
+    background-color: #16171a;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    min-height: 36px;
+    padding: 0 10px;
+}
+
+.macos-traffic-group {
+    margin-left: 2px;
+}
+
+.macos-traffic-btn {
+    background: transparent;
+    border: none;
+    border-radius: 9999px;
+    padding: 0;
+    min-width: 12px;
+    min-height: 12px;
+    box-shadow: none;
+}
+.macos-traffic-btn:hover {
+    background: transparent;
+}
+
+.macos-cast-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.88);
+    letter-spacing: -0.1px;
+}
+
+.macos-cast-tool-btn,
+.macos-cast-tool-btn > button {
+    background: transparent;
+    border: none;
+    border-radius: 7px;
+    padding: 4px 6px;
+    min-width: 26px;
+    min-height: 26px;
+    color: rgba(255, 255, 255, 0.80);
+    box-shadow: none;
+}
+.macos-cast-tool-btn:hover,
+.macos-cast-tool-btn > button:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+    color: #ffffff;
+}
+.macos-cast-tool-btn:checked {
+    background-color: rgba(0, 102, 255, 0.25);
+    color: #ffffff;
+}
+
+.macos-nav-pill {
+    background-color: rgba(0, 0, 0, 0.63);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 36px;
+    padding: 4px 10px;
+}
+
+.macos-nav-pill-btn {
+    background: transparent;
+    border: none;
+    border-radius: 9999px;
+    padding: 6px 14px;
+    min-width: 34px;
+    min-height: 28px;
+    box-shadow: none;
+}
+.macos-nav-pill-btn:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+.macos-nav-pill-btn:active {
+    background-color: rgba(0, 102, 255, 0.35);
+}
+
+@keyframes macos-loading-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.macos-loading-mask {
+    background-color: #1a1a1a;
+}
+
+.macos-loading-spinner {
+    animation: macos-loading-spin 1s linear infinite;
+}
+
+.macos-loading-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.72);
+    letter-spacing: -0.1px;
+}
+
+.privacy-cover {
+    background-color: #141416;
+    color: #f2f2f7;
+}
+
+.macos-drag-mask {
+    background-color: rgba(12, 14, 18, 0.82);
+    border: 2px dashed #0066ff;
+    border-radius: 14px;
+    margin: 12px;
+}
+
+.macos-drag-mask-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.macos-tool-popover {
+    padding: 10px 12px;
+    min-width: 210px;
+}
+
+.macos-popover-btn {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: none;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.90);
+}
+.macos-popover-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+.macos-popover-btn:checked {
+    background-color: #0066ff;
+    color: #ffffff;
+}
+
+window.oplus-drop-window {
+    background-color: #16171a;
+    color: rgba(255, 255, 255, 0.92);
+    border-radius: 14px;
+}
+
+.oplus-drop-pill {
+    background-color: #1f2228;
+    border: 1.5px dashed rgba(94, 160, 255, 0.55);
+    border-radius: 12px;
+    padding: 12px 18px;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500;
+}

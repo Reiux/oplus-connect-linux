@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+
+# Proprietary OPPO macOS/Windows/Android files (extracted locally by install.sh)
+/artifacts/
+/dist/
+/crates/oplus-connect-ui/assets/macos-cast/
+
+# Node dependencies
+/linux-electron-shim/node_modules/
+
+# Local logs & OS clutter
+*.log
+.DS_Store
